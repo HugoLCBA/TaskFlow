@@ -7,5 +7,184 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+     <div class="app">
+
+    <!-- ========== 1. BARRA LATERAL (izquierda) ========== -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icono">✔</span>
+        <span>TaskFlow</span>
+      </div>
+
+      <nav class="menu">
+        <a href="#" class="menu-item activo">🏠 Inicio</a>
+        <a href="#" class="menu-item">📊 Estadísticas</a>
+        <a href="#" class="menu-item">⚙️ Configuración</a>
+        <a href="#" class="menu-item">ℹ️ Acerca de</a>
+      </nav>
+
+      <div class="sidebar-final">
+        <div class="cohete">🚀</div>
+        <p>¡Planifica, avanza y cumple tus metas!</p>
+      </div>
+    </aside>
+
+    <!-- ========== 2. CONTENIDO PRINCIPAL ========== -->
+    <main class="principal">
+
+      <!-- 2.1 Cabecera: buscador + notificaciones + avatar -->
+      <header class="cabecera">
+        <input type="search" class="buscador" placeholder="🔍 Buscar tareas...">
+        <div class="cabecera-derecha">
+          <div class="campana">🔔<span class="aviso">3</span></div>
+          <div class="avatar">TF</div>
+        </div>
+      </header>
+
+      <div class="contenido">
+
+        <!-- ===== ZONA IZQUIERDA ===== -->
+        <section class="zona-izquierda">
+
+          <!-- 2.2 Banner de bienvenida -->
+          <div class="bienvenida">
+            <div>
+              <h1>👋 ¡Bienvenidos de nuevo!</h1>
+              <p>Gestiona las tareas del equipo de forma sencilla y visual</p>
+            </div>
+            <div class="avion">✈️</div>
+          </div>
+
+          <!-- 2.3 Formulario para añadir tarea -->
+          <div class="tarjeta nueva-tarea">
+            <h2>➕ Añadir nueva tarea</h2>
+            <form class="formulario">
+              <input type="text" placeholder="Escribe una nueva tarea...">
+              <input type="date">
+              <select>
+                <option>Sin categoría</option>
+                <option>Diseño</option>
+                <option>Backend</option>
+                <option>Frontend</option>
+                <option>Docs</option>
+                <option>Bug</option>
+              </select>
+              <button type="button" class="boton">+ Añadir</button>
+            </form>
+          </div>
+
+          <!-- 2.4 Tablero con 3 columnas -->
+          <div class="tablero">
+
+            <!-- Columna: Por hacer -->
+            <div class="columna por-hacer">
+              <div class="columna-titulo">
+                <span class="punto azul"></span> Por hacer
+                <span class="contador">3</span>
+              </div>
+
+              <div class="tarea">
+                <span class="check"></span>
+                <div>
+                  <p class="tarea-nombre">Diseñar la pantalla de inicio</p>
+                  <div class="tarea-info">📅 Lun, 14 Dic <span class="etiqueta diseno">Diseño</span></div>
+                </div>
+              </div>
+
+              <div class="tarea">
+                <span class="check"></span>
+                <div>
+                  <p class="tarea-nombre">Añadir modo oscuro</p>
+                  <div class="tarea-info">📅 Mié, 16 Dic <span class="etiqueta frontend">Frontend</span></div>
+                </div>
+              </div>
+
+              <div class="tarea">
+                <span class="check"></span>
+                <div>
+                  <p class="tarea-nombre">Escribir el README</p>
+                  <div class="tarea-info">📅 Vie, 18 Dic <span class="etiqueta docs">Docs</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Columna: En proceso -->
+            <div class="columna en-proceso">
+              <div class="columna-titulo">
+                <span class="punto verde"></span> En proceso
+                <span class="contador">2</span>
+              </div>
+
+              <div class="tarea">
+                <span class="check"></span>
+                <div>
+                  <p class="tarea-nombre">Mejorar la velocidad de carga</p>
+                  <div class="tarea-info">📅 Mar, 15 Dic <span class="etiqueta backend">Backend</span></div>
+                </div>
+              </div>
+
+              <div class="tarea">
+                <span class="check"></span>
+                <div>
+                  <p class="tarea-nombre">Arreglar el botón de login</p>
+                  <div class="tarea-info">📅 Jue, 17 Dic <span class="etiqueta bug">Bug</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Columna: Completadas -->
+            <div class="columna completadas">
+              <div class="columna-titulo">
+                <span class="punto verde-oscuro"></span> Completadas
+                <span class="contador">1</span>
+              </div>
+
+              <div class="tarea hecha">
+                <span class="check">✔</span>
+                <div>
+                  <p class="tarea-nombre">Crear el repositorio en GitHub</p>
+                  <div class="tarea-info">📅 Mié, 9 Dic 🎉</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ===== PANEL DERECHO ===== -->
+        <aside class="panel-derecho">
+
+          <!-- 2.5 Progreso -->
+          <div class="tarjeta">
+            <h3>📈 Tu progreso</h3>
+            <div class="circulo">
+              <div class="circulo-interior">17%</div>
+            </div>
+            <p class="texto-centrado"><strong>1</strong> de <strong>6</strong> tareas completadas</p>
+          </div>
+
+          <!-- 2.6 Categorías -->
+          <div class="tarjeta">
+            <h3>Categorías</h3>
+            <ul class="categorias">
+              <li><span class="punto azul"></span> Diseño <span class="numero">1</span></li>
+              <li><span class="punto naranja"></span> Backend <span class="numero">1</span></li>
+              <li><span class="punto morado"></span> Frontend <span class="numero">1</span></li>
+              <li><span class="punto verde"></span> Docs <span class="numero">1</span></li>
+              <li><span class="punto rojo"></span> Bug <span class="numero">1</span></li>
+            </ul>
+          </div>
+
+          <!-- 2.7 Mensaje motivador -->
+          <div class="tarjeta motivacion">
+            <div class="trofeo">🏆</div>
+            <h3>¡Vamos, equipo!</h3>
+            <p>Cada tarea cuenta para llegar a la meta.</p>
+          </div>
+
+        </aside>
+      </div>
+    </main>
+  </div>
 </body>
 </html>
