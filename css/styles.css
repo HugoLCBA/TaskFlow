@@ -1,0 +1,266 @@
+/* =========================================
+   1. VARIABLES: colores y medidas que se repiten
+   ========================================= */
+:root {
+  --morado: #7c3aed;
+  --morado-oscuro: #6d28d9;
+  --oscuro: #2e2a47;
+  --fondo: #f3f1fb;
+  --blanco: #ffffff;
+  --texto: #3b3a4a;
+  --gris: #8a8aa0;
+  --azul: #4f6bed;
+  --verde: #2fa37a;
+  --naranja: #f0a04b;
+  --rojo: #e5536f;
+  --radio: 16px;
+  --sombra: 0 4px 14px rgba(80, 60, 160, 0.10);
+}
+
+/* =========================================
+   2. RESET: quitamos márgenes por defecto
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+/* La app entera: barra lateral + contenido, uno al lado del otro */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+   3. BARRA LATERAL
+   ========================================= */
+.sidebar {
+  width: 220px;
+  background: var(--oscuro);
+  color: var(--blanco);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 24px 24px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 32px;
+}
+
+.logo-icono {
+  width: 34px;
+  height: 34px;
+  background: var(--morado);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-item {
+  color: #d6d3ea;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.menu-item.activo {
+  background: var(--morado);
+  color: var(--blanco);
+  font-weight: bold;
+}
+
+/* margin-top: auto empuja este bloque al final de la barra */
+.sidebar-final {
+  margin-top: auto;
+  text-align: center;
+}
+
+.cohete {
+  font-size: 64px;
+}
+
+.sidebar-final p {
+  font-weight: bold;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   4. CONTENIDO PRINCIPAL Y CABECERA
+   ========================================= */
+.principal {
+  flex: 1;
+  padding: 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.buscador {
+  width: 360px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  font-size: 14px;
+}
+
+.cabecera-derecha {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* position: relative en el padre + absolute en el hijo = colocar el número encima de la campana */
+.campana {
+  position: relative;
+  font-size: 22px;
+}
+
+.aviso {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  width: 18px;
+  height: 18px;
+  background: var(--rojo);
+  color: var(--blanco);
+  font-size: 11px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--morado);
+  color: var(--blanco);
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Rejilla de 2 columnas: zona izquierda (flexible) + panel derecho (260px) */
+.contenido {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 20px;
+}
+
+.zona-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Caja blanca reutilizable */
+.tarjeta {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  padding: 20px;
+  box-shadow: var(--sombra);
+}
+
+/* =========================================
+   5. BANNER DE BIENVENIDA
+   ========================================= */
+.bienvenida {
+  background: linear-gradient(90deg, #ede9fe, #c4b5fd);
+  border-radius: var(--radio);
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bienvenida h1 {
+  font-size: 30px;
+  color: var(--oscuro);
+}
+
+.bienvenida p {
+  margin-top: 6px;
+  color: #4b4569;
+}
+
+.avion {
+  font-size: 48px;
+}
+
+/* =========================================
+   6. FORMULARIO "AÑADIR NUEVA TAREA"
+   ========================================= */
+.nueva-tarea h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.formulario {
+  display: flex;
+  gap: 12px;
+}
+
+.formulario input,
+.formulario select {
+  padding: 10px 14px;
+  border: 1px solid #e2e0ef;
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--texto);
+  background: var(--blanco);
+}
+
+.formulario input[type="text"] {
+  flex: 1; /* ocupa todo el espacio que sobra */
+}
+
+.boton {
+  background: var(--morado);
+  color: var(--blanco);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background: var(--morado-oscuro);
+}
