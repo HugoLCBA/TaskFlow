@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TaskFlow - Organiza y avanza</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/tablero.css">
 </head>
 <body>
      <div class="app">
 
-    <!-- ========== 1. BARRA LATERAL (izquierda) ========== -->
     <aside class="sidebar">
       <div class="logo">
         <span class="logo-icono">✔</span>
@@ -29,10 +29,8 @@
       </div>
     </aside>
 
-    <!-- ========== 2. CONTENIDO PRINCIPAL ========== -->
     <main class="principal">
 
-      <!-- 2.1 Cabecera: buscador + notificaciones + avatar -->
       <header class="cabecera">
         <input type="search" class="buscador" placeholder="🔍 Buscar tareas...">
         <div class="cabecera-derecha">
@@ -43,10 +41,8 @@
 
       <div class="contenido">
 
-        <!-- ===== ZONA IZQUIERDA ===== -->
         <section class="zona-izquierda">
 
-          <!-- 2.2 Banner de bienvenida -->
           <div class="bienvenida">
             <div>
               <h1>👋 ¡Bienvenidos de nuevo!</h1>
@@ -55,7 +51,6 @@
             <div class="avion">✈️</div>
           </div>
 
-          <!-- 2.3 Formulario para añadir tarea -->
           <div class="tarjeta nueva-tarea">
             <h2>➕ Añadir nueva tarea</h2>
             <form class="formulario">
@@ -108,7 +103,6 @@
               </div>
             </div>
 
-            <!-- Columna: En proceso -->
             <div class="columna en-proceso">
               <div class="columna-titulo">
                 <span class="punto verde"></span> En proceso
@@ -151,10 +145,8 @@
           </div>
         </section>
 
-        <!-- ===== PANEL DERECHO ===== -->
         <aside class="panel-derecho">
 
-          <!-- 2.5 Progreso -->
           <div class="tarjeta">
             <h3>📈 Tu progreso</h3>
             <div class="circulo">
@@ -163,7 +155,6 @@
             <p class="texto-centrado"><strong>1</strong> de <strong>6</strong> tareas completadas</p>
           </div>
 
-          <!-- 2.6 Categorías -->
           <div class="tarjeta">
             <h3>Categorías</h3>
             <ul class="categorias">
@@ -175,7 +166,6 @@
             </ul>
           </div>
 
-          <!-- 2.7 Mensaje motivador -->
           <div class="tarjeta motivacion">
             <div class="trofeo">🏆</div>
             <h3>¡Vamos, equipo!</h3>
